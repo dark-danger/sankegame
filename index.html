@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Classic Snake</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-layer"></div>
+
+    <div id="loading-screen" class="screen">
+        <h1 class="glow-text">Loading...</h1>
+        <div class="spinner"></div>
+    </div>
+
+    <div id="start-screen" class="screen hidden">
+        <h1 class="glow-text title">Classic Snake</h1>
+        <button id="start-btn" class="gold-btn">Start Game</button>
+    </div>
+
+    <div id="game-screen" class="screen hidden">
+        <div class="top-bar">
+            <div class="score-container">
+                <span class="score-label">Score:</span>
+                <span id="score" class="glow-text">0</span>
+            </div>
+            <div class="high-score-container">
+                <span class="score-label">Best:</span>
+                <span id="high-score" class="glow-text">0</span>
+            </div>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="game-canvas"></canvas>
+            <div class="vignette"></div>
+        </div>
+
+        <div id="mobile-controls">
+            <div class="d-pad">
+                <button class="dir-btn up" id="btn-up">▲</button>
+                <button class="dir-btn left" id="btn-left">◀</button>
+                <button class="dir-btn down" id="btn-down">▼</button>
+                <button class="dir-btn right" id="btn-right">▶</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="game-over-screen" class="screen hidden">
+        <h1 class="glow-text title">Game Over</h1>
+        <div class="final-score-box">
+            <p>Score: <span id="final-score" class="glow-text">0</span></p>
+        </div>
+        <button id="restart-btn" class="gold-btn">Restart</button>
+    </div>
+
+    <div id="pause-screen" class="screen hidden overlay">
+        <h1 class="glow-text">PAUSED</h1>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
